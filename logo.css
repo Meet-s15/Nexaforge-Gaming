@@ -1,0 +1,180 @@
+/* NexaForge Logo Styles */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 28px;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.brand:hover {
+    transform: translateY(-2px);
+    text-shadow: 0 0 20px rgba(34, 197, 94, 0.5);
+}
+
+.nexaforge-logo {
+    width: 45px;
+    height: 45px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0070f3 0%, #003791 50%, #0070f3 100%);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 112, 243, 0.3);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.nexaforge-logo:hover {
+    transform: rotate(5deg) scale(1.1);
+    box-shadow: 0 8px 25px rgba(0, 112, 243, 0.5);
+}
+
+.nexaforge-logo::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    animation: logoShine 3s infinite;
+}
+
+@keyframes logoShine {
+    0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+    100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+}
+
+.logo-icon {
+    font-size: 24px;
+    font-weight: 900;
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 1;
+}
+
+.logo-img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    border-radius: 8px;
+    position: relative;
+    z-index: 1;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.logo-main {
+    font-size: 28px;
+    font-weight: 900;
+    background: linear-gradient(135deg, #0070f3 0%, #22c55e 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: none;
+}
+
+.logo-tagline {
+    font-size: 10px;
+    font-weight: 600;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 2px;
+}
+
+/* Alternative Logo Variants */
+.logo-variant-2 {
+    background: linear-gradient(135deg, #22c55e 0%, #0070f3 50%, #22c55e 100%);
+}
+
+.logo-variant-3 {
+    background: linear-gradient(135deg, #ff6b6b 0%, #0070f3 50%, #ff6b6b 100%);
+}
+
+.logo-minimal {
+    background: transparent;
+    border: 2px solid #0070f3;
+    box-shadow: none;
+}
+
+.logo-minimal .logo-icon {
+    color: #0070f3;
+}
+
+/* Logo Animation Effects */
+.logo-pulse {
+    animation: logoPulse 2s infinite;
+}
+
+@keyframes logoPulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.logo-glow {
+    animation: logoGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes logoGlow {
+    from { box-shadow: 0 4px 15px rgba(0, 112, 243, 0.3); }
+    to { box-shadow: 0 8px 25px rgba(0, 112, 243, 0.6), 0 0 30px rgba(0, 112, 243, 0.4); }
+}
+
+/* Responsive Logo */
+@media (max-width: 768px) {
+    .nexaforge-logo {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .logo-icon {
+        font-size: 18px;
+    }
+    
+    .logo-main {
+        font-size: 22px;
+    }
+    
+    .logo-tagline {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+    
+    .brand {
+        font-size: 22px;
+    }
+}
+
+/* Logo Loading Animation */
+.logo-loading {
+    animation: logoSpin 1s linear infinite;
+}
+
+@keyframes logoSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Logo Hover Effects */
+.brand:hover .logo-main {
+    background: linear-gradient(135deg, #22c55e 0%, #0070f3 100%);
+}
+
+.brand:hover .nexaforge-logo {
+    background: linear-gradient(135deg, #22c55e 0%, #003791 50%, #22c55e 100%);
+}
